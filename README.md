@@ -14,9 +14,9 @@ A simple and modern To-Do List application built using **HTML, CSS, and JavaScri
 
 ## 📸 Preview
 
-![To-Do App Screenshot](./To-Do-preview-1.png)
+![To-Do App Screenshot](./preview-1.png)
 
-![To-Do App Screenshot 2](./To-Do-preview-2.png)
+![To-Do App Screenshot 2](./preview-2.png)
 
 ## 🛠️ Technologies Used
 
