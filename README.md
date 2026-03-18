@@ -10,7 +10,6 @@ A simple and modern To-Do List application built using **HTML, CSS, and JavaScri
 - 🌙 Dark mode UI
 - ⚡ Fast and lightweight
 
-## 📸 Preview
 
 ## 📸 Preview
 
